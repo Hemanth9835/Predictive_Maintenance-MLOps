@@ -381,11 +381,3 @@ Possible next steps include:
 * API authentication
 * Centralized monitoring dashboards
 * Container orchestration
-
-## Author
-
-**Sanjibani Dash**
-
-Data Science & AI Student
-
-GitHub: https://github.com/sanjibanidash
