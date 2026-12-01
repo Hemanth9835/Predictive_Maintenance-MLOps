@@ -1,0 +1,27 @@
+# MLflow
+mlruns/
+mlflow.db
+
+# Python
+__pycache__/
+*.py[cod]
+
+# CatBoost generated files
+catboost_info/
+
+# Generated datasets
+live_data.csv
+synthetic_data.csv
+updated_training_data.csv
+
+# Temporary files
+New Text Document.txt
+New Text Document (2).txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Old model artifacts
+rf_model.pkl
+scaler.pkl
